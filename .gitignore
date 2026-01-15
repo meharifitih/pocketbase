@@ -1,0 +1,8 @@
+.env
+*.log
+*.db
+*.sqlite
+vendor/
+.DS_Store
+/bin
+/tmp
